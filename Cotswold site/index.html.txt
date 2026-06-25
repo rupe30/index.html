@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotswolds Car Hire | Performance & Luxury</title>
+    <style>
+        /* Modern Minimalist Styling */
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            padding: 40px;
+            text-align: center;
+            background: #ffffff;
+        }
+        h1 {
+            font-weight: 300;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin: 0;
+        }
+        .hero {
+            height: 400px;
+            background: #e0e0e0; /* Placeholder for a sleek car image */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #fff;
+            text-align: center;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background: #000;
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Cotswolds Car Hire</h1>
+    </header>
+
+    <div class="hero">
+        [ Image Placeholder: High-End Vehicle Interior ]
+    </div>
+
+    <div class="container">
+        <h2>Refined Driving Experience</h2>
+        <p>Premium vehicle hire for the discerning driver. Experience the beauty of the Cotswolds in unparalleled comfort and performance.</p>
+        <a href="mailto:info@cotswoldscarhire.co.uk" class="btn">INQUIRE NOW</a>
+    </div>
+
+</body>
+</html>
